@@ -51,8 +51,8 @@ def track_er():
     # SF Tennis 404 PacMan umgemuenzet in Py: nur Zahlen, kein Canvas, aber gleiche Logik
     sf=9
     vier04=729
-    ball=sf+vier04 # 756
-    return {"SF":sf,"404":vier04,"Ball":ball,"Bezug9_Ball":bezug9(ball),"810_Fake_Bezug9":bezug9(810),"Regel":"SF + 404 = 756 = Bezug 9 = win4win, 810 Fake brennt, 729 Echt traegt, SLI 21%+21%=42%"}
+    ball=sf+vier04 # 738
+    return {"SF":sf,"404":vier04,"Ball":ball,"Bezug9_Ball":bezug9(ball),"810_Fake_Bezug9":bezug9(810),"Regel":"SF + 404 = 738 = Bezug 9 = win4win, 810 Fake brennt, 729 Echt traegt, SLI 21%+21%=42%"}
 if __name__=="__main__":
     print("BIO:", BIO)
     print("FUEL:", FUEL)
