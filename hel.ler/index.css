@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #070b0a;
+  --panel: #0d1512;
+  --panel2: #111d18;
+  --line: #22362d;
+  --ink: #e8f5ef;
+  --dim: #93aa9f;
+  --cyan: #00ffd0;
+  --gold: #ffcc33;
+  --pink: #ff2d95;
+}
+body { background: var(--bg); }
